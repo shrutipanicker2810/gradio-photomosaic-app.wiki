@@ -8,8 +8,8 @@ The photomosaic generator implements a comprehensive four-stage pipeline for con
 -	Mosaic Assembly: The final photomosaic is constructed by replacing each grid cell with its corresponding best-match tile image, utilizing efficient array indexing and assignment operations.
 
 Two algorithmic implementations were developed to demonstrate the computational benefits of vectorization:
-•	Vectorized Implementation: Utilizes NumPy array operations and SciPy's cdist function for simultaneous distance calculations across all grid cells and tiles.
-•	Loop-based Implementation: Employs traditional nested Python loops for sequential tile matching, serving as a performance baseline for comparison.
+- Vectorized Implementation: Utilizes NumPy array operations and SciPy's cdist function for simultaneous distance calculations across all grid cells and tiles.
+- Loop-based Implementation: Employs traditional nested Python loops for sequential tile matching, serving as a performance baseline for comparison.
 
 Performance Metrics
 Quality assessment employs two standard image similarity metrics validated in computer vision research:
