@@ -1,6 +1,6 @@
 Welcome to the gradio-photomosaic-app wiki!
 
-Algorithm Implementation
+Algorithm Implementation: 
 The photomosaic generator implements a comprehensive four-stage pipeline for converting input images into tile-based artistic representations:
 -	Color Quantization: The input image undergoes uniform color quantization where the RGB color space (0-255) is divided into discrete levels. For 16-level quantization, each color channel is mapped to 16 distinct values, effectively reducing the color palette from 16.7 million to 4,096 possible colors. This preprocessing step ensures consistent color matching between input regions and available tiles.
 -	Grid Division: The quantized image is systematically divided into a regular grid structure using efficient NumPy array reshaping operations. The implementation supports three grid configurations: 16×16 (256 tiles), 32×32 (1,024 tiles), and 64×64 (4,096 tiles), with automatic cropping to ensure exact divisibility.
